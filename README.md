@@ -1,5 +1,7 @@
 # CuccuPOS Frontend
 
+For a local UI preview, start with **Run it** below. For sign-in and data access, follow **Configuration** and review the [Realtime Database rules](database.rules.json). See the [system summary](system_summary.md) for the wider application design.
+
 React + TypeScript + Vite + Tailwind CSS + shadcn/ui, backed by **Firebase** (Auth + Realtime Database + Cloud Functions).
 
 ## Run it
